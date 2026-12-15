@@ -1,0 +1,2 @@
+# -MP083-Kiswahili-English-Engineering-Glossary-Bot.
+For this project, a bot is required to translate Engineering terms from Kiswahili to English and vice versa. The program also should be able to provide a correct output, despite an incorrect input. This is in the case of a typing error for any language, English or Kiswahili, used. A user is also able to add on words that are not present in the bot.
