@@ -1,66 +1,63 @@
+
+import os
 import csv
 import difflib
-with open("Glossary.csv",encoding="utf-8-sig")as my_file:
-    next(my_file)
-    terms=list(csv.DictReader(my_file))
-while True:
-    word=input("English or Kiswahili word(for exit):").strip()
-    if word.lower()=="exit":
-        print("Thank you for using the Engineering glossary bot!")
-        break
+FILENAME = "Glossary.csv"
+def load_glossary():
+    glossary = {}
+    with open("GLOSSARY.CSV",encoding="utf-8-sig") as file:
+        for row in csv.reader(file):
+            if len(row)<3:
+                continue
+            english=row[0].strip()
+            kiswahili=row[2].strip()
+            if english and kiswahili and english.upper()!="ENGLISH":
+                glossary[english.lower()]=(english,kiswahili)
+                glossary[kiswahili.lower()]=(english,kiswahili)
+    print("Words loaded:",len(glossary))
+    return glossary
+def suggest_word(glossary, word):
+    suggestions = difflib.get_close_matches(word.lower(), glossary.keys(), n=5, cutoff=0.6)
+    if suggestions:
+        print("Did you mean:")
+        for suggestion in suggestions:
+            english, kiswahili = glossary[suggestion]
+            print("-", english, "<->", kiswahili)
+    else:
+        print("No similar words found.")
+def translate(glossary):
+    word = input("Enter a word to translate: ").strip()
     if not word:
-        print("Please enter a valid word.")
-        continue
-    found=False
-    for row in terms:
-        english_word=row["ENGLISH"].strip().lower()
-        kiswahili_word=row["KISWAHILI"].strip().lower()
-        if english_word==word.lower():
-            print("SUCCESS-Translation found.")
-            print("Kiswahili:",kiswahili_word)
-            found=True
+        print("Please enter a word.")
+        return
+    result = glossary.get(word.lower())
+    if result:
+        english, kiswahili = result
+        print("TRANSLATION")
+        print("English:", english)
+        print("Kiswahili:", kiswahili)
+    else:
+        print("Word not found.")
+        suggest_word(glossary, word)
+def main():
+    print("================================")
+    print(" ENGLISH - KISWAHILI TRANSLATOR")
+    print("================================")
+    glossary = load_glossary()
+    if not glossary:
+        print("No glossary words loaded.")
+        return
+    while True:
+        print("1. Translate a word")
+        print("2. Exit")
+        choice = input("Choose an option: ").strip()
+        if choice == "1":
+            translate(glossary)
+        elif choice == "2":
+            print("Thank you for using the translator!")
             break
-        elif kiswahili_word.lower()==word.lower():
-            print("SUCCESS-Translation found.")
-            print("English:",english_word)
-            found=True
-            break
-    if not found:
-            print("FALSE INPUT-Word not found in the glossary.")
-            english_words=[row["ENGLISH"].strip().lower() for row in terms]
-            kiswahili_words=[row["KISWAHILI"].strip().lower() for row in terms]
-            closest_english=difflib.get_close_matches(word.lower(),english_words,n=1,cutoff=0.6)
-            closest_kiswahili=difflib.get_close_matches(word.lower(),kiswahili_words,n=1,cutoff=0.6)
-            suggestions=[]
-            seen=set()
-            for column, matches in[("ENGLISH",closest_english),("KISWAHILI",closest_kiswahili)]:
-                for match in matches:
-                    for row in terms:
-                        if row[column].strip().lower()==match:
-                         key=(row["ENGLISH"],row["KISWAHILI"])
-                         if key not in seen:
-                                suggestions.append((row,column))
-                                seen.add(key)
-                                break
-            if suggestions:
-                                print("Did you mean:")
-                                for i, (row, column) in enumerate(suggestions, start=1):
-                                    print(f"{i}. {row[column]} ({column.title()})")
-                                    choice=input("Enter the number of the correct translation or press Enter to skip:").strip()
-                                if choice =="":
-                                        print("Translation skipped.")
-                                elif choice.isdigit():
-                                        number=int(choice)
-                                        if 1<=number<=len(suggestions):
-                                            selected_row, selected_column=suggestions[number-1]
-                                            print("SUCCESS-Translation found.")
-                                            if selected_column=="ENGLISH":
-                                                print("Kiswahili:",selected_row["KISWAHILI"])
-                                            else:
-                                                print("English:",selected_row["ENGLISH"])
-                                        else:
-                                            print("Invalid selection. Please try again.")
-                                else:
-                                    print("No similar words found.")
-                                    print("Please check your spelling or try a different word.")
-                                    
+        else:
+            print("Invalid choice. Please try again.")
+
+if __name__ == "__main__":
+    main()
