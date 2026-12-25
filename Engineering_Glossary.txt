@@ -1,0 +1,339 @@
+KISWAHILI-ENGLISH ENGINEERING GLOSSARY
+=======================================================
+
+1.English:Acid
+ Kiswahili:Asidi
+2.English:Aircraft
+ Kiswahili:Ndege
+3.English:Airport
+ Kiswahili:Uwanja wa ndege
+4.English:Alkali
+ Kiswahili:Alikali
+5.English:Alternating current
+ Kiswahili:Mkondogeu
+6.English:Ammeter
+ Kiswahili:Ameta
+7.English:Ampere
+ Kiswahili:Ampea
+8.English:Amplifier
+ Kiswahili:Amplifaya
+9.English:Amplitude
+ Kiswahili:Tambo
+10.English:Analog-to-digital converter
+ Kiswahili:Kibadilishi cha analogi kwenda dijitali
+11.English:Anchor
+ Kiswahili:Nanga
+12.English:Antenna
+ Kiswahili:Antena
+13.English:Armature
+ Kiswahili:Amecha
+14.English:Axle
+ Kiswahili:Ekseli
+15.English:Battery
+ Kiswahili:Betri
+16.English:Beam
+ Kiswahili:Boriti
+17.English:Bearing
+ Kiswahili:Flani
+18.English:Blackout
+ Kiswahili:Giza tupu
+19.English:Boat
+ Kiswahili:Mashua
+20.English:Bolt
+ Kiswahili:Bolti
+21.English:Brake
+ Kiswahili:Breki
+22.English:Breaker
+ Kiswahili:Kikate
+23.English:Brick
+ Kiswahili:Tofali
+24.English:Bridge
+ Kiswahili:Daraja
+25.English:Capacitance
+ Kiswahili:Kapasitensi
+26.English:Capacitive reactance
+ Kiswahili:Mmenyuko wa kapasita
+27.English:Capacitor
+ Kiswahili:Kapasita
+28.English:Capacitor bank
+ Kiswahili:Benki ya kapasita
+29.English:Capacitor voltage transformer
+ Kiswahili:Transfoma ya volteji ya kapasita
+30.English:Carbon dioxide
+ Kiswahili:Kaboni dayoksaidi
+31.English:Catalyst
+ Kiswahili:Kichocheo
+32.English:Cathode-ray oscilloscope
+ Kiswahili:Osiloskopu ya mwale wa kathodi
+33.English:Cement
+ Kiswahili:Saruji
+34.English:Chassis
+ Kiswahili:Chasi
+35.English:Chemical reaction
+ Kiswahili:Mmenyuko wa kemikali
+36.English:Circuit analysis technique
+ Kiswahili:Mbinu ya uchambuzi wa saketi
+37.English:Circuit analysis technique
+ Kiswahili:Saketi
+38.English:Circuit board
+ Kiswahili:Ubao ya saketi
+39.English:Clutch
+ Kiswahili:Klachi
+40.English:Column
+ Kiswahili:Nguzo
+41.English:Compression
+ Kiswahili:Mgandamizo
+42.English:Concrete
+ Kiswahili:Zege
+43.English:Conductivity
+ Kiswahili:Upitishaji
+44.English:Conductor
+ Kiswahili:Kipitishi
+45.English:Construction
+ Kiswahili:Ujenzi
+46.English:Contractor
+ Kiswahili:Mkandarisi
+47.English:Control system
+ Kiswahili:Mfumo wa udhibiti
+48.English:Cost
+ Kiswahili:Gharama
+49.English:Crop
+ Kiswahili:Zao
+50.English:Culvert
+ Kiswahili:Kalvati
+51.English:Current
+ Kiswahili:Mkondo wa umeme
+52.English:Dam
+ Kiswahili:Bwawa
+53.English:Decoder
+ Kiswahili:Simbua
+54.English:Density
+ Kiswahili:Msongamano
+55.English:Design
+ Kiswahili:Usanifu
+56.English:Diode
+ Kiswahili:Diodi
+57.English:Dissipation
+ Kiswahili:Utapanyaji
+58.English:Drainage
+ Kiswahili:Mifereji
+59.English:Drawing
+ Kiswahili:Mchoro
+60.English:Dynamo
+ Kiswahili:Dainamo
+61.English:Efficiency
+ Kiswahili:Ufanisi
+62.English:Electric carrier
+ Kiswahili:Kipitisha umeme
+63.English:Electricity
+ Kiswahili:Umeme
+64.English:Electrode
+ Kiswahili:Electrodi
+65.English:Electromagnet
+ Kiswahili:Sumaku umeme
+66.English:Energy
+ Kiswahili:Nishati
+67.English:Engine
+ Kiswahili:Injini
+68.English:Engineer
+ Kiswahili:Mhandisi
+69.English:Engineering
+ Kiswahili:Uhandisi
+70.English:Evaporation
+ Kiswahili:Uvukizaji
+71.English:Excavation
+ Kiswahili:Uchimbaji
+72.English:Exhaust
+ Kiswahili:Moshi wa kutolea
+73.English:Farm
+ Kiswahili:Shamba
+74.English:Fertilizer
+ Kiswahili:Mbolea
+75.English:Filtration
+ Kiswahili:Uchujaji
+76.English:Force
+ Kiswahili:Nguvu
+77.English:Foundation
+ Kiswahili:Msingi
+78.English:Frequency
+ Kiswahili:Marudio
+79.English:Friction
+ Kiswahili:Msuguano
+80.English:Fuel
+ Kiswahili:Mafuta
+81.English:Fuse
+ Kiswahili:Fyuzi
+82.English:Galvanometer
+ Kiswahili:Galvanometa
+83.English:Gamma ray
+ Kiswahili:Miali gama
+84.English:Gear
+ Kiswahili:Gia
+85.English:Generator
+ Kiswahili:Jenereta
+86.English:Gravel
+ Kiswahili:Changarawe
+87.English:Hammer
+ Kiswahili:Nyundo
+88.English:Harmonic
+ Kiswahili:Hamoniki
+89.English:Harvest
+ Kiswahili:Mavuno
+90.English:Heat
+ Kiswahili:Joto
+91.English:Hydrogen
+ Kiswahili:Hidrojeni
+92.English:Inductance
+ Kiswahili:Induktansi
+93.English:Inductor
+ Kiswahili:Kidukiza
+94.English:Information
+ Kiswahili:Kuarifu
+95.English:Input
+ Kiswahili:Pembejeo
+96.English:Insulator
+ Kiswahili:Kihami
+97.English:Joule
+ Kiswahili:Jouli
+98.English:Length
+ Kiswahili:Urefu
+99.English:Livestock
+ Kiswahili:Mifugo
+100.English:Load
+ Kiswahili:Mzigo
+101.English:Machine
+ Kiswahili:Mashine
+102.English:Magnet
+ Kiswahili:Sumaku umeme
+103.English:Magnet field
+ Kiswahili:Ugasumaku
+104.English:Maintenance
+ Kiswahili:Matengenezo
+105.English:Mass
+ Kiswahili:Misa
+106.English:Measurement
+ Kiswahili:Kipino
+107.English:Microphone
+ Kiswahili:Mikrofoni
+108.English:Microprocessor
+ Kiswahili:Maiko-prosesa
+109.English:Microwave
+ Kiswahili:Wimbi maikro
+110.English:Mixture
+ Kiswahili:Mchanganyiko
+111.English:Modem
+ Kiswahili:Modemu
+112.English:Nut
+ Kiswahili:Nati
+113.English:Ohm
+ Kiswahili:omu
+114.English:Oscillation
+ Kiswahili:Mbembeu
+115.English:Oscilloscope
+ Kiswahili:Osiloskopu
+116.English:Oxygen
+ Kiswahili:Oksijeni
+117.English:Permeability
+ Kiswahili:Mpenyo
+118.English:Photometer
+ Kiswahili:Kipimanuru
+119.English:Pipe
+ Kiswahili:Bomba
+120.English:Piston
+ Kiswahili:Pistoni
+121.English:Plan
+ Kiswahili:Ramani
+122.English:Plaster
+ Kiswahili:Lipu
+123.English:Port
+ Kiswahili:Bandari
+124.English:Power
+ Kiswahili:Nguvu
+125.English:Pressure
+ Kiswahili:Shinikizo
+126.English:Printer
+ Kiswahili:Mpiga chapa
+127.English:Project
+ Kiswahili:Mradi
+128.English:Propeller
+ Kiswahili:Propela
+129.English:Pump
+ Kiswahili:Pampu
+130.English:Quality
+ Kiswahili:Ubora
+131.English:Radiator
+ Kiswahili:Radieta
+132.English:Resistance
+ Kiswahili:Ukinzani
+133.English:Resistor
+ Kiswahili:Kinzani
+134.English:Road
+ Kiswahili:Barabara
+135.English:Roof
+ Kiswahili:Paa
+136.English:Safety
+ Kiswahili:Usalama
+137.English:Sand
+ Kiswahili:Mchanga
+138.English:Scaffold
+ Kiswahili:Kiunzi
+139.English:Screw
+ Kiswahili:Skrubi
+140.English:Seed
+ Kiswahili:Mbegu
+141.English:Ship
+ Kiswahili:Meli
+142.English:Slab
+ Kiswahili:Bamba
+143.English:Soil
+ Kiswahili:Udongo
+144.English:Solution
+ Kiswahili:Mmumuyo
+145.English:Speed
+ Kiswahili:Kasi
+146.English:Spring
+ Kiswahili:Chemchemi
+147.English:Steering wheel
+ Kiswahili:Usukani
+148.English:Survey
+ Kiswahili:Upimaji
+149.English:Technician
+ Kiswahili:Fundi sanifu
+150.English:Temperature
+ Kiswahili:Halijoto
+151.English:Tension
+ Kiswahili:Mvutano
+152.English:Thickness
+ Kiswahili:Unene
+153.English:Tool
+ Kiswahili:Zana
+154.English:Tractor
+ Kiswahili:Trekta
+155.English:Transformer
+ Kiswahili:Transfoma
+156.English:Transistor
+ Kiswahili:Transista
+157.English:Tyre
+ Kiswahili:Tariri
+158.English:Valve
+ Kiswahili:Vali
+159.English:Vehicle
+ Kiswahili:Gari
+160.English:Voltage
+ Kiswahili:Volteji
+161.English:Volume
+ Kiswahili:Ujazo
+162.English:Wall
+ Kiswahili:Ukuta
+163.English:Weight
+ Kiswahili:Uzito
+164.English:Welding
+ Kiswahili:Uchomeleaji
+165.English:Wheel
+ Kiswahili:Gurudumu
+166.English:Width
+ Kiswahili:Upana
+167.English:Wing
+ Kiswahili:Bawa
+---------------------------------------------
+Total terms:167
